@@ -46,7 +46,7 @@
 <h2 class="pkg-version" data-toc-text="development version" id="transferegovr-development-version">transferegovr (development version)<a class="anchor" aria-label="anchor" href="#transferegovr-development-version"></a></h2>
 </div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.3.0" id="transferegovr-030">transferegovr 0.3.0<a class="anchor" aria-label="anchor" href="#transferegovr-030"></a></h2>
+<h2 class="pkg-version" data-toc-text="0.3.0" id="transferegovr-030">transferegovr 0.3.0<a class="anchor" aria-label="anchor" href="#transferegovr-030"></a></h2><p class="text-muted">CRAN release: 2026-10-30</p>
 <ul><li>
 <strong><code>discricionarias</code> is new</strong>: discretionary and legal transfers, the module that absorbed SICONV, published on the API host in October 2026 as the first of the four stages the government has announced. 12 tables and about 11.8 million rows — more than the other four modules together — covering proposals (1.16 million, plus 45,607 cancelled), proponents, programs, the physical schedule, the detailed application of funds (5.05 million rows, the largest table in these APIs), and the Novo PAC selection process, which until now was not traceable through any of these APIs. <code><a href="../reference/module_shortcuts.html">tg_discricionarias()</a></code> joins the other module shortcuts, and <code>"siconv"</code> and <code>"discricionarias_e_legais"</code> resolve as aliases. 86 tables, 1,300 columns and 1,308 parameters in all, against 74, 1,045 and 1,059.</li>
 <li>The new module’s endpoints enforce their page limit (200) and their list-value limit (200) like the others, ignore unknown parameters like the others, and their row order was verified to be stable across page sizes, across repeated calls and at depth, which is what makes pagination safe. Three upstream defects to know about: on <code>propostas</code> and <code>propostas-canceladas</code> a malformed list filter answers HTTP 500 rather than the 400 the other endpoints use (the package’s client-side validation means a well-formed query never hits this); <code>apoiadores-emendas-programas</code> answers 500 to its <code>valor_repasse_proposta_apoiadores_emendas</code> filter for every value probed; and <code>propostas_canceladas</code> holds at least one row the service cannot serialize — as of 2026-10-29, any page containing its 71st row is a 500, so fetching that table from the start fails at the default page size. A smaller <code>.page_size</code>, an <code>.offset</code> past the row, or a filter that excludes it are the workarounds until it is fixed upstream.</li>
@@ -123,7 +123,7 @@
 
 
     <footer><div class="pkgdown-footer-left">
-  <p>Developed by André Leite, Marcos Wasiliew, Hugo Vasconcelos, Carlos Amorim, Diogo Bezerra, Júlia Nascimento Barreto.</p>
+  <p>Developed by André Leite, Marcos Wasiliew, Hugo Vasconcelos, Carlos Amorim, Diogo Bezerra, Júlia Nascimento Barreto, Hortênsia Nunes Braz de Oliveira.</p>
 </div>
 
 <div class="pkgdown-footer-right">

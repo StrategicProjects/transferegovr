@@ -4,6 +4,8 @@
 
 ## transferegovr 0.3.0
 
+CRAN release: 2026-10-30
+
 - **`discricionarias` is new**: discretionary and legal transfers, the
   module that absorbed SICONV, published on the API host in October 2026
   as the first of the four stages the government has announced. 12

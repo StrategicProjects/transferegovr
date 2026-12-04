@@ -43,5 +43,5 @@ Other cache:
 
 ``` r
 tg_cache_dir()
-#> [1] "/tmp/Rtmp4lKd3U/transferegovr-cache"
+#> [1] "/tmp/RtmpHR2K1Y/transferegovr-cache"
 ```

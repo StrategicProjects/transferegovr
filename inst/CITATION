@@ -13,7 +13,8 @@ bibentry(
     person("Hugo", "Vasconcelos"),
     person("Carlos", "Amorim"),
     person("Diogo", "Bezerra"),
-    person("Júlia", "Nascimento Barreto")
+    person("Júlia", "Nascimento Barreto"),
+    person("Hortênsia", "Nunes Braz de Oliveira")
   ),
   year = year,
   note = paste("R package version", meta$Version),
